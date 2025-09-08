@@ -1,4 +1,4 @@
-# Ash SQL has_many Distinct Bug
+# Ash SQL Sorting Prevents Distinct Bug
 
 ## Problem Overview
 
