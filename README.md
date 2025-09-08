@@ -1,4 +1,4 @@
-# Ash SQL Sorting Prevents Distinct Bug
+# ash_sql sort breaks distinct repro
 
 ## Problem Overview
 
